@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TK Voltz Motos | Motos elétricas com entrega em todo o RJ</title>
+<meta name="description" content="TK Voltz Motos: distribuidora de motos elétricas com nota fiscal, garantia e pagamento só no ato da entrega. Conheça a X13 Plus e fale no WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="TK Voltz Motos | Motos elétricas no RJ">
+<meta property="og:description" content="Nota fiscal, garantia e pagamento só no ato da entrega. Entrega em todo o RJ. Fale no WhatsApp.">
+<meta property="og:url" content="https://proximaia-30.github.io/tkvoltz-demo/">
+<meta property="og:image" content="https://proximaia-30.github.io/tkvoltz-demo/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a05">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#f5c518;--bg:#0a0a05;--bg2:#12120a;--txt:#f7f5ee;--mut:#b8b4a4}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Archivo,system-ui,sans-serif;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.grid-bg{position:fixed;inset:0;z-index:-2;background:linear-gradient(rgba(245,197,24,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(245,197,24,.05) 1px,transparent 1px);background-size:56px 56px;animation:gridmove 14s linear infinite}
+@keyframes gridmove{to{background-position:56px 56px}}
+.glow{position:fixed;z-index:-1;width:70vw;height:70vw;max-width:900px;max-height:900px;border-radius:50%;background:radial-gradient(circle,rgba(245,197,24,.14),transparent 60%);top:-20vw;right:-20vw;animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.5;transform:scale(1.08)}}
+header{position:fixed;top:0;left:0;right:0;z-index:40;backdrop-filter:blur(10px);background:rgba(10,10,5,.72);border-bottom:1px solid rgba(245,197,24,.18)}
+.hbar{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;max-width:1180px;margin:0 auto}
+.hbar img{height:44px;width:44px;border-radius:50%}
+.hbar .nm{font-weight:800;letter-spacing:.06em;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#111;font-weight:800;padding:13px 22px;border-radius:999px;text-decoration:none;font-size:15px;box-shadow:0 8px 30px rgba(245,197,24,.35);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--gold);border:1.5px solid var(--gold);box-shadow:none}
+.btn svg{width:19px;height:19px;fill:currentColor}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:110px 20px 60px;position:relative}
+.hero img.logo{width:min(230px,52vw);border-radius:50%;box-shadow:0 0 80px rgba(245,197,24,.35);animation:heroIn 1s cubic-bezier(.2,.9,.2,1) both}
+@keyframes heroIn{from{opacity:0;transform:translateY(40px) scale(.92)}}
+.eyebrow{margin:26px 0 10px;color:var(--gold);font-weight:800;letter-spacing:.28em;text-transform:uppercase;font-size:12px;animation:heroIn 1s .15s both}
+h1{font-family:'Archivo Black',Archivo,sans-serif;font-size:clamp(30px,6.4vw,64px);line-height:1.04;text-transform:uppercase;animation:heroIn 1s .25s both}
+h1 em{font-style:normal;color:var(--gold);text-shadow:0 0 34px rgba(245,197,24,.4)}
+.hero p.sub{margin:18px auto 26px;max-width:620px;color:var(--mut);font-size:clamp(15px,2.4vw,18px);animation:heroIn 1s .35s both}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;animation:heroIn 1s .45s both}
+.trust{display:flex;gap:10px 26px;flex-wrap:wrap;justify-content:center;margin-top:34px;color:var(--mut);font-size:13.5px;animation:heroIn 1s .55s both}
+.trust b{color:var(--txt)}
+.trust span{display:flex;align-items:center;gap:8px}
+.trust svg{width:16px;height:16px;fill:var(--gold)}
+.scrollhint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:var(--gold);font-size:12px;letter-spacing:.3em;text-transform:uppercase;animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translate(-50%,8px)}}
+.spin{position:relative;height:340svh}
+.spin .stick{position:sticky;top:0;height:100svh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.spin video{width:min(92vw,880px);border-radius:18px;box-shadow:0 30px 90px rgba(0,0,0,.6)}
+.spin .cap{position:absolute;left:50%;transform:translateX(-50%);bottom:8svh;text-align:center;opacity:0;transition:opacity .4s;width:min(90vw,560px)}
+.spin .cap.on{opacity:1}
+.spin .cap b{display:block;font-family:'Archivo Black';font-size:clamp(20px,4.4vw,34px);text-transform:uppercase;color:var(--gold)}
+.spin .cap span{color:var(--mut);font-size:14.5px}
+.spin .tag{position:absolute;top:9svh;left:50%;transform:translateX(-50%);color:var(--mut);letter-spacing:.3em;font-size:11px;text-transform:uppercase}
+section{padding:84px 0}
+h2{font-family:'Archivo Black';font-size:clamp(24px,4.6vw,42px);text-transform:uppercase;line-height:1.08}
+h2 em{font-style:normal;color:var(--gold)}
+.lead{color:var(--mut);margin-top:12px;max-width:640px}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:36px}
+.spec{background:linear-gradient(160deg,var(--bg2),#0d0d07);border:1px solid rgba(245,197,24,.16);border-radius:16px;padding:20px 16px;transition:transform .25s,border-color .25s}
+.spec:hover{transform:translateY(-4px);border-color:rgba(245,197,24,.5)}
+.spec b{display:block;font-size:20px;color:var(--gold)}
+.spec span{font-size:13px;color:var(--mut)}
+.badge-law{margin-top:44px;border:1px dashed rgba(245,197,24,.5);border-radius:16px;padding:20px 22px;display:flex;gap:16px;align-items:center;background:rgba(245,197,24,.06)}
+.badge-law svg{width:34px;height:34px;fill:var(--gold);flex:none}
+.badge-law p{font-size:14.5px}
+.badge-law small{color:var(--mut)}
+.models{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:36px}
+.card{background:linear-gradient(170deg,#161609,#0c0c06);border:1px solid rgba(245,197,24,.16);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card .im{aspect-ratio:4/3;overflow:hidden;background:#000}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .im img{transform:scale(1.05)}
+.card .bd{padding:20px}
+.card h3{font-family:'Archivo Black';font-size:20px;text-transform:uppercase}
+.card ul{list-style:none;margin:12px 0 18px;color:var(--mut);font-size:14px;display:grid;gap:6px}
+.card ul li::before{content:'⚡';margin-right:8px}
+.price{color:var(--gold);font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:36px}
+.gallery figure{border-radius:16px;overflow:hidden;position:relative;background:#111}
+.gallery img{width:100%;height:300px;object-fit:cover}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;font-size:12.5px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#eee}
+.realbadge{position:absolute;top:10px;left:10px;background:var(--gold);color:#111;font-size:10.5px;font-weight:800;padding:4px 9px;border-radius:6px;letter-spacing:.08em}
+footer{border-top:1px solid rgba(245,197,24,.18);padding:54px 0 40px;background:#080804}
+.fgrid{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:center}
+.social{display:flex;gap:14px}
+.social a{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;transition:background .2s}
+.social a:hover{background:rgba(245,197,24,.12)}
+.social svg{width:21px;height:21px;fill:var(--gold)}
+.credit{margin-top:30px;text-align:center;color:var(--mut);font-size:13px}
+.credit b{color:var(--gold)}
+.wafloat{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(37,211,102,.45);animation:bob2 2.4s ease-in-out infinite}
+@keyframes bob2{50%{transform:translateY(-6px)}}
+.wafloat svg{width:30px;height:30px;fill:#fff}
+.cookie{position:fixed;left:14px;right:14px;bottom:14px;z-index:60;max-width:520px;margin:0 auto;background:#14140c;border:1px solid rgba(245,197,24,.4);border-radius:16px;padding:16px 18px;display:none;gap:12px;flex-wrap:wrap;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.cookie.show{display:flex}
+.cookie p{font-size:13px;color:var(--mut);flex:1 1 240px}
+.cookie a{color:var(--gold)}
+.cookie button{border:0;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer;font-family:inherit}
+.cookie .ok{background:var(--gold);color:#111}
+.cookie .no{background:transparent;color:var(--mut);border:1px solid #444}
+@media (max-width:640px){.spin{height:280svh}.gallery img{height:240px}}
+@media (prefers-reduced-motion:reduce){.grid-bg,.glow,.scrollhint,.wafloat{animation:none}.reveal{opacity:1;transform:none}.spin{height:auto}.spin .stick{position:static;height:auto;padding:20px 0}}
+</style>
+</head>
+<body>
+<div class="grid-bg"></div><div class="glow"></div>
+<header><div class="hbar">
+<span style="display:flex;align-items:center;gap:12px"><img src="img/logo.webp" alt="Logo TK Voltz Motos" width="44" height="44"><span class="nm">TK VOLTZ MOTOS</span></span>
+<a class="btn" href="https://wa.me/5521996295300?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TK%20Voltz%20e%20quero%20saber%20mais%20sobre%20as%20motos%20el%C3%A9tricas." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.4.6c-.1.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.2Z"/></svg>WhatsApp</a>
+</div></header>
+<main>
+<section class="hero" id="topo">
+<img class="logo" src="img/logo.webp" alt="TK Voltz Motos" width="230" height="230">
+<div class="eyebrow">Distribuidora de motos elétricas · Rio de Janeiro</div>
+<h1>A sua próxima moto é <em>elétrica</em>. E é <em>TK Voltz</em>.</h1>
+<p class="sub">Nota fiscal, garantia e pagamento só no ato da entrega. Você escolhe, a TK Voltz entrega em todo o estado do RJ.</p>
+<div class="cta-row">
+<a class="btn" href="https://wa.me/5521996295300?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TK%20Voltz%20e%20quero%20saber%20mais%20sobre%20as%20motos%20el%C3%A9tricas." target="_blank" rel="noopener">Quero a minha</a>
+<a class="btn ghost" href="#x13">Conhecer a X13 Plus</a>
+</div>
+<div class="trust">
+<span><svg viewBox="0 0 24 24"><path d="M12 1 3 5v6c0 5.6 3.8 10.7 9 12 5.2-1.3 9-6.4 9-12V5l-9-4Z"/></svg><b>Nota fiscal e garantia</b></span>
+<span><svg viewBox="0 0 24 24"><path d="M20 8h-3V4H3C1.9 4 1 4.9 1 6v11h2a3 3 0 0 0 6 0h6a3 3 0 0 0 6 0h2v-5l-3-4Z"/></svg><b>Entrega em todo o RJ</b></span>
+<span><svg viewBox="0 0 24 24"><path d="M21 7H3a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1ZM2 5V4h20v1H2Z"/></svg><b>Pagamento só no ato da entrega</b></span>
+</div>
+<div class="scrollhint">role para girar</div>
+</section>
+
+<div class="spin" id="x13">
+<div class="stick">
+<div class="tag">X13 Plus · gire com o scroll</div>
+<video id="spin360" muted playsinline preload="auto" poster="img/x13-poster.webp" src="img/x13-360.mp4"></video>
+<div class="cap" data-s="0"><b>Design que impõe respeito</b><span>Pneus largos, postura de moto de verdade.</span></div>
+<div class="cap" data-s="1"><b>Farol de LED</b><span>Ver e ser visto, de dia e de noite.</span></div>
+<div class="cap" data-s="2"><b>Bateria de lítio removível</b><span>Carregue em qualquer tomada, bivolt.</span></div>
+<div class="cap" data-s="3"><b>Até 200 kg de capacidade</b><span>Garupa, baú e o que mais precisar.</span></div>
+</div>
+</div>
+
+<section id="specs"><div class="wrap reveal">
+<h2>X13 <em>Plus</em>: ficha completa</h2>
+<p class="lead">A queridinha da loja. Economia de elétrica com presença de moto.</p>
+<div class="specs">
+<div class="spec"><b>50 km</b><span>de autonomia</span></div>
+<div class="spec"><b>Lítio</b><span>bateria removível</span></div>
+<div class="spec"><b>200 kg</b><span>de capacidade</span></div>
+<div class="spec"><b>3</b><span>níveis de velocidade</span></div>
+<div class="spec"><b>LED</b><span>farol + painel digital</span></div>
+<div class="spec"><b>Alarme</b><span>e buzina de fábrica</span></div>
+</div>
+<div class="badge-law">
+<svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm-1.2 14.6-4-4 1.7-1.7 2.3 2.3 5-5 1.7 1.7-6.7 6.7Z"/></svg>
+<p><b>Autopropelido: dispensa CNH e emplacamento</b> — categoria conforme a Resolução CONTRAN nº 996. <small>Saia da loja acelerando, sem burocracia.</small></p>
+</div>
+</div></section>
+
+<section id="modelos"><div class="wrap reveal">
+<h2>Escolha a sua <em>cor</em></h2>
+<p class="lead">A X13 Plus está na loja em dois acabamentos. Outros modelos, como a Tank M16 e a Tank 4, chegam a todo momento: chame no WhatsApp e veja o estoque do dia.</p>
+<div class="models">
+<div class="card">
+<div class="im"><img src="img/x13-frontleft.webp" alt="X13 Plus vermelha e preta" loading="lazy" width="1280" height="853"></div>
+<div class="bd"><h3>X13 Plus · Vermelha</h3>
+<ul><li>Acabamento vermelho/preto</li><li>Baú porta-objetos incluso</li><li>Pronta entrega</li></ul>
+<div class="price">Valor sob consulta</div>
+<a class="btn" href="https://wa.me/5521996295300?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20X13%20Plus%20vermelha%20da%20TK%20Voltz." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+</div>
+<div class="card">
+<div class="im"><img src="img/x13-branca.webp" alt="X13 Plus branca com banco marrom" loading="lazy" width="900" height="1150"></div>
+<div class="bd"><h3>X13 Plus · Branca</h3>
+<ul><li>Acabamento branco com banco caramelo</li><li>Retrovisores e painel digital</li><li>Pronta entrega</li></ul>
+<div class="price">Valor sob consulta</div>
+<a class="btn" href="https://wa.me/5521996295300?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20X13%20Plus%20branca%20da%20TK%20Voltz." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+</div>
+</div>
+</div></section>
+
+<section id="real"><div class="wrap reveal">
+<h2>Bastidores <em>reais</em></h2>
+<p class="lead">Fotos verdadeiras da operação TK Voltz: estoque, entrega e os detalhes da sua próxima moto.</p>
+<div class="gallery">
+<figure><span class="realbadge">FOTO REAL</span><img src="img/real-loja.webp" alt="Showroom TK Voltz com dezenas de motos" loading="lazy"><figcaption>Estoque cheio de motos esperando por você</figcaption></figure>
+<figure><span class="realbadge">FOTO REAL</span><img src="img/real-entrega.webp" alt="Entrega de motos TK Voltz" loading="lazy"><figcaption>Entregas saindo para todo o RJ</figcaption></figure>
+<figure><span class="realbadge">FOTO REAL</span><img src="img/real-bau.webp" alt="Baú e plaquinha de autopropelido" loading="lazy"><figcaption>Baú e identificação de autopropelido</figcaption></figure>
+<figure><span class="realbadge">FOTO REAL</span><img src="img/real-dono.webp" alt="Equipe TK Voltz" loading="lazy"><figcaption>Quem atende você todos os dias</figcaption></figure>
+</div>
+</div></section>
+
+<section id="cta"><div class="wrap reveal" style="text-align:center">
+<h2>Sua moto elétrica está a <em>uma mensagem</em> de distância</h2>
+<p class="lead" style="margin-left:auto;margin-right:auto">Chame agora no WhatsApp, veja o estoque do dia e agende sua entrega. Pagamento só quando a moto estiver na sua mão.</p>
+<div style="margin-top:28px"><a class="btn" href="https://wa.me/5521996295300?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TK%20Voltz%20e%20quero%20falar%20sobre%20as%20motos%20el%C3%A9tricas." target="_blank" rel="noopener">(21) 99629-5300</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<span style="display:flex;align-items:center;gap:12px"><img src="img/logo.webp" alt="" width="52" height="52" style="border-radius:50%"><span><b>TK VOLTZ MOTOS</b><br><small style="color:var(--mut)">Distribuidora de motos elétricas · RJ</small></span></span>
+<div class="social">
+<a href="https://wa.me/5521996295300" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.4.6c-.1.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
+<a href="https://www.instagram.com/tkvoltz/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2Zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4Zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-10.4a1.4 1.4 0 1 1-2.9 0 1.4 1.4 0 0 1 2.9 0Z"/></svg></a>
+</div>
+</div>
+<div class="credit"><a href="privacidade.html" style="color:var(--mut)">Política de privacidade</a><br><br>Demo feita pela <b>Próxima IA</b></div>
+</div></footer>
+
+<a class="wafloat" href="https://wa.me/5521996295300?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TK%20Voltz." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.4.6c-.1.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
+
+<div class="cookie" id="cookie">
+<p>Usamos cookies para melhorar sua experiência, conforme a LGPD. Nada é coletado sem o seu OK.</p>
+<button class="ok" onclick="cookieSet('sim')">Aceitar</button>
+<button class="no" onclick="cookieSet('nao')">Recusar</button>
+<a href="privacidade.html" style="font-size:12px">Saiba mais</a>
+</div>
+
+<script>
+(function(){
+var v=document.getElementById('spin360'),spin=document.getElementById('x13'),caps=document.querySelectorAll('.spin .cap');
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,t=0,cur=0;
+function onScroll(){if(reduced)return;var r=spin.getBoundingClientRect();var total=r.height-innerHeight;var p=Math.min(1,Math.max(0,-r.top/total));t=p*(v.duration||7);}
+function tick(){cur+=(t-cur)*0.12;if(v.readyState>1&&Math.abs(v.currentTime-cur)>0.03){try{v.currentTime=cur}catch(e){}}
+var seg=Math.floor((t/(v.duration||7))*4);caps.forEach(function(c,i){c.classList.toggle('on',i===Math.min(3,seg)&&t>0.02)});requestAnimationFrame(tick)}
+addEventListener('scroll',onScroll,{passive:true});v.addEventListener('loadedmetadata',onScroll);onScroll();tick();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+function cookieSet(v){localStorage.setItem('tk_cookie',v);document.getElementById('cookie').classList.remove('show')}
+if(!localStorage.getItem('tk_cookie')){setTimeout(function(){document.getElementById('cookie').classList.add('show')},1200)}
+</script>
+</body>
+</html>
